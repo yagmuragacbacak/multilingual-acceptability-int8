@@ -1,0 +1,27 @@
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Model weights, tokenizer artifacts & experiment outputs (exceed GitHub 100 MB limit)
+saved_objects/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.model
+.exp_*
+wandb/
+
+# Course dataset files (not redistributed)
+data/
+*.csv
+
+# Archives, notebooks & OS files
+*.zip
+.ipynb_checkpoints/
+.DS_Store
+.env
